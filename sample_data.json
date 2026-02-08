@@ -1,0 +1,71 @@
+{
+  "_comment": "Synthetic HSS/UDM subscriber records for educational analysis. ALL DATA IS FICTIONAL.",
+  "_spec_reference": "3GPP TS 23.003 (Numbering), TS 33.102 (3G Security), TS 33.501 (5G Security)",
+  "records": [
+    {
+      "imsi": "450051234567890",
+      "msisdn": "+821012345678",
+      "iccid": "8982050112345678901",
+      "auth": {
+        "ki_sha256": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2",
+        "opc_sha256": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b",
+        "amf": "8000",
+        "sqn": "000000000001"
+      },
+      "plan": "5G_PREMIUM",
+      "region": "KR"
+    },
+    {
+      "imsi": "450059876543210",
+      "msisdn": "+821098765432",
+      "iccid": "8982050198765432109",
+      "auth": {
+        "ki_sha256": "b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3",
+        "opc_sha256": "2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c",
+        "amf": "8000",
+        "sqn": "000000000042"
+      },
+      "plan": "LTE_STANDARD",
+      "region": "KR"
+    },
+    {
+      "imsi": "450081112223334",
+      "msisdn": "+821011122233",
+      "iccid": "8982080111222333445",
+      "auth": {
+        "ki_sha256": "c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4",
+        "opc_sha256": "",
+        "amf": "8000",
+        "sqn": "000000000003"
+      },
+      "plan": "LTE_BASIC",
+      "region": "KR"
+    },
+    {
+      "imsi": "450064445556667",
+      "msisdn": "+821044455566",
+      "iccid": "8982060444555666778",
+      "auth": {
+        "ki_sha256": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5",
+        "opc_sha256": "4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e",
+        "amf": "8000",
+        "sqn": "000000000010"
+      },
+      "plan": "5G_BASIC",
+      "region": "KR"
+    },
+    {
+      "imsi": "450057778889990",
+      "msisdn": "+821077788899",
+      "iccid": "8982050777888999002",
+      "auth": {
+        "ki_sha256": "REDACTED",
+        "opc_sha256": "REDACTED",
+        "amf": "8000",
+        "sqn": "000000000000"
+      },
+      "plan": "5G_UNLIMITED",
+      "region": "KR"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Captures (potentially sensitive)
+*.pcap
+*.pcapng
+!bpf_backdoor_detection/sample.pcap
+
+# Temp
+*.tmp
+*.log
